@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/GymApp.DataAccess/">
+    <Project Path="GymAppDataAccessLayer/GymAppDataAccess.csproj" />
+  </Folder>
+  <Folder Name="/GymApp.Business/">
+    <Project Path="GymAppBusiness/GymAppBusiness.csproj" />
+  </Folder>
+  <Folder Name="/GymApp.Entity/">
+    <Project Path="GymAppEntities/GymAppEntities.csproj" />
+  </Folder>
+  <Folder Name="/GymApp.Presentation/">
+    <Project Path="GymAppPresentation/GymAppPresentation.csproj" Id="88777970-f2c4-4aeb-8101-a7ace1f6f7de" />
+  </Folder>
+</Solution>
